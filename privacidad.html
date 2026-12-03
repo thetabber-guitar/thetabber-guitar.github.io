@@ -1,46 +1,60 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacidad · theTabber</title>
+<title>Privacy · Privacidad · theTabber</title>
 <meta name="theme-color" content="#0A0908">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
+<script src="lang.js"></script>
 <style>
-  :root { --bg:#0A0908; --fg:#EFE3C8; --muted:#b9ad94; --accent:#E8892B; --card:#1a1714; }
+  :root { --bg:#0A0908; --fg:#EFE3C8; --muted:#b9ad94; }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:32px 20px 48px; text-align:center; }
-  .logo { width:min(260px,70vw); height:auto; }
-  h1 { font-size:2rem; margin:8px 0 4px; }
-  .tag { color:var(--muted); margin:0 0 28px; }
-  .buttons { display:flex; flex-direction:column; gap:12px; max-width:380px; margin:0 auto; }
-  .btn { display:block; padding:14px 18px; border-radius:14px; text-decoration:none; font-weight:600; color:var(--bg); background:var(--fg); }
-  .btn small { display:block; font-weight:400; font-size:.85rem; opacity:.75; }
-  .btn.main { background:var(--accent); }
-  .btn.soon { background:transparent; color:var(--muted); border:1px dashed #4a4339; cursor:default; }
-  .shots { display:flex; gap:12px; justify-content:center; margin:36px 0 8px; overflow-x:auto; padding-bottom:8px; }
-  .shots img { width:180px; height:auto; border-radius:16px; border:1px solid #2b2620; flex:none; }
-  ul { text-align:left; max-width:520px; margin:24px auto; padding-left:1.2em; }
-  li { margin:6px 0; }
-  footer { color:var(--muted); font-size:.9rem; margin-top:36px; }
-  footer a, .note a { color:var(--fg); }
-  .note { color:var(--muted); font-size:.9rem; max-width:460px; margin:14px auto 0; }
-
-  main { text-align:left; }
+  html[data-ui="en"] .es, html[data-ui="es"] .en { display:none !important; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:20px 20px 48px; }
   a { color:var(--fg); }
+  .top { display:flex; justify-content:space-between; color:var(--muted); }
+  .top a { color:var(--muted); }
   h1 { font-size:1.6rem; }
   table { border-collapse:collapse; width:100%; font-size:.95rem; }
   th, td { border:1px solid #3a342c; padding:8px; vertical-align:top; text-align:left; }
-  hr { border:0; border-top:1px solid #3a342c; margin:40px 0; }
-  .back { display:inline-block; margin-bottom:12px; }
 </style>
 </head>
 <body>
 <main>
-<a class="back" href="./">← theTabber</a>
-<p><a href="#en">English below</a></p>
+<p class="top">
+  <a href="./">← theTabber</a>
+  <span><a class="en" href="?lang=es" data-set-lang="es" lang="es">Español</a><a class="es" href="?lang=en" data-set-lang="en" lang="en">English</a></span>
+</p>
+<section class="en" lang="en">
+<h1>theTabber privacy policy</h1>
+<p><em>Last updated: December 3, 2026</em></p>
+<p>theTabber is a free guitar tab and sheet music reader with no ads and
+no accounts, made by an individual developer.</p>
+<ul>
+<li><strong>I don't collect any of your data.</strong> No accounts, analytics, ads,
+    automatic crash reports or servers of my own.</li>
+<li>Your songs, setlists, settings and files are stored <strong>only on your
+    device</strong>, in the app's private storage, and are removed when you
+    uninstall it. Backups are only created when you ask, where you
+    choose.</li>
+<li><strong>Microphone (tuner):</strong> used only while the tuner is open. Audio is
+    analysed on the device in real time; it is <strong>never recorded, stored
+    or sent anywhere</strong>.</li>
+<li><strong>Internet:</strong> only when you tap "Look up details on MusicBrainz" or
+    "Find cover online" on a song. The app then sends that song's title, artist and album
+    to <a href="https://musicbrainz.org">MusicBrainz</a>, and the chosen album ID
+    to the <a href="https://coverartarchive.org">Cover Art Archive</a>, over HTTPS.
+    These services also see your IP address. I receive nothing. See the
+    <a href="https://metabrainz.org/privacy">MetaBrainz privacy policy</a>.</li>
+<li>The app is not directed at children under 13.</li>
+<li>Changes to this policy will be posted here with a new date.</li>
+</ul>
+<p>Contact: <a href="mailto:esteban.serrano+thetabberguitar@gmail.com">esteban.serrano+thetabberguitar@gmail.com</a>.</p>
+</section>
+<section class="es" lang="es">
 <h1>Política de privacidad de theTabber</h1>
 <p><em>Última actualización: 3 de diciembre de 2026</em></p>
 <p>theTabber es una app gratuita, sin anuncios y sin cuentas, para leer y
@@ -111,32 +125,6 @@ basta con desinstalarla.</p>
 la fecha de arriba antes de publicar esa versión.</p>
 <h2>Contacto</h2>
 <p>Dudas sobre esta política: <a href="mailto:esteban.serrano+thetabberguitar@gmail.com">esteban.serrano+thetabberguitar@gmail.com</a>.</p>
-<hr>
-<section id="en" lang="en">
-<h1>theTabber privacy policy (English)</h1>
-<p><em>Last updated: December 3, 2026</em></p>
-<p>theTabber is a free guitar tab and sheet music reader with no ads and
-no accounts, made by an individual developer.</p>
-<ul>
-<li><strong>I don't collect any of your data.</strong> No accounts, analytics, ads,
-    automatic crash reports or servers of my own.</li>
-<li>Your songs, setlists, settings and files are stored <strong>only on your
-    device</strong>, in the app's private storage, and are removed when you
-    uninstall it. Backups are only created when you ask, where you
-    choose.</li>
-<li><strong>Microphone (tuner):</strong> used only while the tuner is open. Audio is
-    analysed on the device in real time; it is <strong>never recorded, stored
-    or sent anywhere</strong>.</li>
-<li><strong>Internet:</strong> only when you tap "Look up details on MusicBrainz" or
-    "Find cover online" on a song. The app then sends that song's title, artist and album
-    to <a href="https://musicbrainz.org">MusicBrainz</a>, and the chosen album ID
-    to the <a href="https://coverartarchive.org">Cover Art Archive</a>, over HTTPS.
-    These services also see your IP address. I receive nothing. See the
-    <a href="https://metabrainz.org/privacy">MetaBrainz privacy policy</a>.</li>
-<li>The app is not directed at children under 13.</li>
-<li>Changes to this policy will be posted here with a new date.</li>
-</ul>
-<p>Contact: <a href="mailto:esteban.serrano+thetabberguitar@gmail.com">esteban.serrano+thetabberguitar@gmail.com</a>.</p>
 </section>
 </main>
 </body>
