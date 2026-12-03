@@ -29,6 +29,8 @@
   .btn { display:block; padding:14px 18px; border-radius:14px; text-decoration:none; font-weight:600; color:var(--bg); background:var(--fg); }
   .btn small { display:block; font-weight:400; font-size:.85rem; opacity:.75; }
   .btn.main { background:var(--accent); }
+  .btn.dl { order:2; }
+  .btn.dl.main { order:1; }
   .btn.soon { background:transparent; color:var(--muted); border:1px dashed #4a4339; cursor:default; }
   .shots { display:flex; gap:12px; margin:36px 0 8px; overflow-x:auto; padding-bottom:8px; }
   .shots img:first-child { margin-left:auto; } .shots img:last-child { margin-right:auto; }
@@ -54,10 +56,20 @@
   </p>
 
   <div class="buttons">
-    <a class="btn main" id="download" href="https://github.com/thetabber-guitar/thetabber-guitar.github.io/releases">
-      <span class="en">Download for Android</span><span class="es" lang="es">Descargar para Android</span>
-      <small><span id="version"></span><span class="en">APK · also Windows and Linux</span><span class="es" lang="es">APK · también Windows y Linux</span></small>
-    </a>
+    <div id="downloads" class="buttons">
+      <a class="btn dl" data-os="android" data-asset="-android.apk" href="https://github.com/thetabber-guitar/thetabber-guitar.github.io/releases">
+        <span class="en">Download for Android</span><span class="es" lang="es">Descargar para Android</span>
+        <small><span class="ver"></span>APK</small>
+      </a>
+      <a class="btn dl" data-os="windows" data-asset="-windows-setup.exe" href="https://github.com/thetabber-guitar/thetabber-guitar.github.io/releases">
+        <span class="en">Download for Windows</span><span class="es" lang="es">Descargar para Windows</span>
+        <small><span class="ver"></span><span class="en">Installer · 64-bit</span><span class="es" lang="es">Instalador · 64 bits</span></small>
+      </a>
+      <a class="btn dl" data-os="linux" data-asset="-linux-x64.tar.gz" href="https://github.com/thetabber-guitar/thetabber-guitar.github.io/releases">
+        <span class="en">Download for Linux</span><span class="es" lang="es">Descargar para Linux</span>
+        <small><span class="ver"></span>tar.gz · x64</small>
+      </a>
+    </div>
     <!-- When it is on Google Play, replace with / Cuando esté en Google Play, cambiar por:
     <a class="btn" href="https://play.google.com/store/apps/details?id=io.github.estebanserranoalvarez.thetabber"><span class="en">Get it on Google Play</span><span class="es" lang="es">Consíguela en Google Play</span></a>
     -->
@@ -65,8 +77,8 @@
     <a class="btn" href="https://ko-fi.com/thetabber">☕ <span class="en">Buy us a coffee</span><span class="es" lang="es">Invítanos a un café</span><small>Ko-fi</small></a>
   </div>
   <p class="note">
-    <span class="en">On Android, opening the APK asks you to allow installs from that source. On Windows, SmartScreen may warn you: “More info” → “Run anyway”. <a href="https://github.com/thetabber-guitar/thetabber-guitar.github.io/releases">All versions and downloads</a>.</span>
-    <span class="es" lang="es">En Android, al abrir el APK te pedirá permitir instalar apps de ese origen. En Windows, SmartScreen puede avisar: «Más información» → «Ejecutar de todas formas». <a href="https://github.com/thetabber-guitar/thetabber-guitar.github.io/releases">Todas las versiones y descargas</a>.</span>
+    <span class="en">On Android, opening the APK asks you to allow installs from that source. On Windows, SmartScreen may warn you: “More info” → “Run anyway”. <a href="https://github.com/thetabber-guitar/thetabber-guitar.github.io/releases">All versions and downloads</a> (also a portable Windows zip).</span>
+    <span class="es" lang="es">En Android, al abrir el APK te pedirá permitir instalar apps de ese origen. En Windows, SmartScreen puede avisar: «Más información» → «Ejecutar de todas formas». <a href="https://github.com/thetabber-guitar/thetabber-guitar.github.io/releases">Todas las versiones y descargas</a> (también un zip portable para Windows).</span>
   </p>
 
   <div class="shots">
@@ -97,17 +109,29 @@
   </footer>
 </main>
 <script>
-  // Enlace directo al APK de la release publicada más reciente (beta o no).
-  // Si la API falla, el botón se queda en la lista de releases.
+  // Sistema del visitante: su botón va primero y destacado (Android por defecto).
+  (function () {
+    var ua = navigator.userAgent;
+    var os = /Android/i.test(ua) ? 'android'
+           : /Windows/i.test(ua) ? 'windows'
+           : /Linux|X11/i.test(ua) ? 'linux' : 'android';
+    var btn = document.querySelector('.dl[data-os="' + os + '"]');
+    if (btn) btn.classList.add('main');
+  })();
+  // Enlaces directos a los archivos de la release publicada más reciente
+  // (beta o no). Si la API falla, los botones llevan a la lista de releases.
   fetch('https://api.github.com/repos/thetabber-guitar/thetabber-guitar.github.io/releases?per_page=10')
     .then(function (r) { return r.ok ? r.json() : []; })
     .then(function (list) {
       var rel = list.find(function (r) { return !r.draft; });
       if (!rel) return;
-      var apk = rel.assets.find(function (a) { return /-android\.apk$/.test(a.name); });
-      if (apk) document.getElementById('download').href = apk.browser_download_url;
-      document.getElementById('version').textContent =
-        rel.tag_name + (rel.prerelease ? ' (beta)' : '') + ' · ';
+      var ver = rel.tag_name + (rel.prerelease ? ' (beta)' : '') + ' · ';
+      document.querySelectorAll('.dl').forEach(function (btn) {
+        var suffix = btn.getAttribute('data-asset');
+        var asset = rel.assets.find(function (a) { return a.name.slice(-suffix.length) === suffix; });
+        if (asset) btn.href = asset.browser_download_url;
+        btn.querySelector('.ver').textContent = ver;
+      });
     })
     .catch(function () {});
 </script>
