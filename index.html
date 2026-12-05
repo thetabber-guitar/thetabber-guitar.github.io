@@ -31,7 +31,8 @@
   .btn.main { background:var(--accent); }
   .btn.dl { order:2; }
   .btn.dl.main { order:1; }
-  .btn.soon { background:transparent; color:var(--muted); border:1px dashed #4a4339; cursor:default; }
+  .play { display:block; margin:-6px auto; }
+  .play img { width:240px; height:auto; display:block; margin:0 auto; }
   .shots { display:flex; gap:12px; margin:36px 0 8px; overflow-x:auto; padding-bottom:8px; }
   .shots img:first-child { margin-left:auto; } .shots img:last-child { margin-right:auto; }
   .shots img { width:180px; height:auto; border-radius:16px; border:1px solid #2b2620; flex:none; }
@@ -70,10 +71,10 @@
         <small><span class="ver"></span>tar.gz · x64</small>
       </a>
     </div>
-    <!-- When it is on Google Play, replace with / Cuando esté en Google Play, cambiar por:
-    <a class="btn" href="https://play.google.com/store/apps/details?id=io.github.estebanserranoalvarez.thetabber"><span class="en">Get it on Google Play</span><span class="es" lang="es">Consíguela en Google Play</span></a>
-    -->
-    <span class="btn soon"><span class="en">Google Play · coming soon</span><span class="es" lang="es">Google Play · muy pronto</span></span>
+    <a class="play" href="https://play.google.com/store/apps/details?id=io.github.estebanserranoalvarez.thetabber">
+      <img class="en" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="646" height="250">
+      <img class="es" lang="es" src="https://play.google.com/intl/en_us/badges/static/images/badges/es_badge_web_generic.png" alt="Disponible en Google Play" width="646" height="250">
+    </a>
     <a class="btn" href="https://ko-fi.com/thetabber">☕ <span class="en">Buy us a coffee</span><span class="es" lang="es">Invítanos a un café</span><small>Ko-fi</small></a>
   </div>
   <p class="note">
