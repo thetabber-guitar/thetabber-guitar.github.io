@@ -31,8 +31,6 @@
   .btn.main { background:var(--accent); }
   .btn.dl { order:2; }
   .btn.dl.main { order:1; }
-  .store { display:block; margin:4px auto; }
-  .store img { height:56px; width:auto; display:block; margin:0 auto; }
   .btn.soon { background:transparent; color:var(--muted); border:1px dashed #4a4339; cursor:default; }
   .shots { display:flex; gap:12px; margin:36px 0 8px; overflow-x:auto; padding-bottom:8px; }
   .shots img:first-child { margin-left:auto; } .shots img:last-child { margin-right:auto; }
@@ -58,9 +56,9 @@
   </p>
 
   <div class="buttons">
-    <a class="store" id="appstore" href="https://apps.apple.com/app/id6843297400">
-      <img class="en" src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" width="167" height="56">
-      <img class="es" lang="es" src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/es-es?size=250x83" alt="Descárgalo en el App Store" width="167" height="56">
+    <a class="btn" id="appstore" href="https://apps.apple.com/app/id6843297400">
+      <span class="en">Download for iPhone and iPad</span><span class="es" lang="es">Descargar para iPhone y iPad</span>
+      <small>App Store</small>
     </a>
     <div id="downloads" class="buttons">
       <a class="btn dl" data-os="android" data-asset="-android.apk" href="https://github.com/thetabber-guitar/thetabber-guitar.github.io/releases">
@@ -124,7 +122,7 @@
     var store = document.getElementById('appstore');
     var dl = document.getElementById('downloads');
     if (!ios && store && dl) dl.parentNode.insertBefore(store, dl.nextSibling);
-    if (ios) return;
+    if (ios) { if (store) store.classList.add('main'); return; }
     var os = /Android/i.test(ua) ? 'android'
            : /Windows/i.test(ua) ? 'windows'
            : /Linux|X11/i.test(ua) ? 'linux' : 'android';
