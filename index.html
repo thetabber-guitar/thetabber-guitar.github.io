@@ -60,6 +60,7 @@
       <span class="en">Download for iPhone and iPad</span><span class="es" lang="es">Descargar para iPhone y iPad</span>
       <small>App Store</small>
     </a>
+    <span class="btn soon"><span class="en">Google Play · coming soon</span><span class="es" lang="es">Google Play · muy pronto</span></span>
     <div id="downloads" class="buttons">
       <a class="btn dl" data-os="android" data-asset="-android.apk" href="https://github.com/thetabber-guitar/thetabber-guitar.github.io/releases">
         <span class="en">Download for Android</span><span class="es" lang="es">Descargar para Android</span>
@@ -77,7 +78,6 @@
     <!-- When it is on Google Play, replace with / Cuando esté en Google Play, cambiar por:
     <a class="btn" href="https://play.google.com/store/apps/details?id=io.github.estebanserranoalvarez.thetabber"><span class="en">Get it on Google Play</span><span class="es" lang="es">Consíguela en Google Play</span></a>
     -->
-    <span class="btn soon"><span class="en">Google Play · coming soon</span><span class="es" lang="es">Google Play · muy pronto</span></span>
     <a class="btn" href="https://ko-fi.com/thetabber">☕ <span class="en">Buy us a coffee</span><span class="es" lang="es">Invítanos a un café</span><small>Ko-fi</small></a>
   </div>
   <p class="note">
@@ -114,14 +114,12 @@
 </main>
 <script>
   // Sistema del visitante: su botón va primero y destacado (Android por defecto).
-  // En iPhone/iPad va primero el App Store; en el resto, el App Store va tras las descargas.
+  // Orden fijo: App Store, Google Play y luego las descargas directas.
   (function () {
     var ua = navigator.userAgent;
     // iPadOS se presenta como Mac; se distingue por la pantalla táctil.
     var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
     var store = document.getElementById('appstore');
-    var dl = document.getElementById('downloads');
-    if (!ios && store && dl) dl.parentNode.insertBefore(store, dl.nextSibling);
     if (ios) { if (store) store.classList.add('main'); return; }
     var os = /Android/i.test(ua) ? 'android'
            : /Windows/i.test(ua) ? 'windows'
