@@ -9,5 +9,7 @@ anuncios y sin cuentas.
 - Descargas (Android, Windows, Linux): [Releases](../../releases/latest)
 - [Política de privacidad](https://thetabber-guitar.github.io/privacidad.html)
 
+theTabber es una app de Eklectikapp.
+
 Este repositorio solo aloja la web y las descargas; el código fuente es
 privado.
