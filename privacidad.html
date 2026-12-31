@@ -19,6 +19,7 @@
   .top { display:flex; justify-content:space-between; color:var(--muted); }
   .top a { color:var(--muted); }
   h1 { font-size:1.6rem; }
+  h2 { font-size:1.25rem; } h3 { font-size:1.05rem; }
   table { border-collapse:collapse; width:100%; font-size:.95rem; }
   th, td { border:1px solid #3a342c; padding:8px; vertical-align:top; text-align:left; }
 </style>
@@ -31,26 +32,66 @@
 </p>
 <section class="en" lang="en">
 <h1>theTabber privacy policy</h1>
-<p><em>Last updated: December 23, 2026</em></p>
+<p><em>Last updated: December 31, 2026</em></p>
 <p>theTabber is a free guitar tab and sheet music reader with no ads and
 no accounts, published by <strong>Eklectikapp</strong>, the brand of an individual
-developer.</p>
+developer. The recorder, the camera and the shared folder arrive with
+version 1.0.0.</p>
 <ul>
 <li><strong>I don't collect any of your data.</strong> No accounts, analytics, ads,
     automatic crash reports or servers of my own.</li>
 <li>Your songs, setlists, settings and files are stored <strong>only on your
-    device</strong>, in the app's private storage, and are removed when you
-    uninstall it. Backups are only created when you ask, where you
-    choose.</li>
+    device</strong>, unless you connect a shared folder (below). On phones and
+    tablets they are removed when you uninstall the app; on a computer,
+    some may remain in your user folder until you delete them. Deleted
+    songs stay in the Trash for 30 days. The app only creates backups
+    when you ask, where you choose.</li>
+<li><strong>System backup:</strong> if it is turned on for your phone or tablet,
+    Android (Google) or iOS (iCloud) may include the app's data, including
+    recordings, in the backup of your own account. The system manages it,
+    not the app, and you can turn it off in its settings. I have no
+    access to it.</li>
 <li><strong>Microphone (tuner):</strong> used only while the tuner is open. Audio is
     analysed on the device in real time; it is <strong>never recorded, stored
     or sent anywhere</strong>.</li>
-<li><strong>Internet:</strong> only when you tap "Look up details on MusicBrainz" or
+<li><strong>Microphone (recorder):</strong> records only after you tap "Start
+    recording", while the app is on screen and with a visible indicator.
+    Recordings are kept with the rest of the app's data; <strong>I never
+    receive them</strong>. You can delete them one by one, and on phones and
+    tablets uninstalling the app removes them. They are not part of the
+    backups the app creates.</li>
+<li><strong>Camera (recorder):</strong> optional. It opens only when you tap "Record
+    with the camera", always shows its image on screen, and closes when
+    you close the panel or leave the app. Videos are stored and deleted
+    like any other recording.</li>
+<li><strong>Sharing a recording:</strong> it leaves your device only if you share it
+    or save it elsewhere. The video contains the sound, the picture if you used
+    the camera, the song's title
+    and artist, and theTabber's branding. The app you choose then handles
+    it under its own policy.</li>
+<li><strong>Shared folder (sync):</strong> optional and off until you connect it in
+    Settings. It copies your scores, their details and covers, setlists,
+    collections, annotations and page settings, plus a random identifier
+    of each device, to a folder of yours. With Dropbox,
+    they go over HTTPS to <strong>your own Dropbox account</strong>; the app can only
+    see its own folder (Apps/theTabber). The access permission and the
+    account email shown in Settings are kept on your device. See the
+    <a href="https://www.dropbox.com/privacy">Dropbox privacy policy</a>. With a
+    folder on your computer, the app only reads and writes there; if
+    another program syncs it, that service's policy applies. <strong>I receive
+    nothing.</strong> You can disconnect at any time; files already in the
+    folder stay there until you delete them.</li>
+<li><strong>Internet:</strong> apart from Dropbox sync and store tips, only when you tap "Look up details on MusicBrainz" or
     "Find cover online" on a song. The app then sends that song's title, artist and album
     to <a href="https://musicbrainz.org">MusicBrainz</a>, and the chosen album ID
     to the <a href="https://coverartarchive.org">Cover Art Archive</a>, over HTTPS.
     These services also see your IP address. I receive nothing. See the
     <a href="https://metabrainz.org/privacy">MetaBrainz privacy policy</a>.</li>
+<li><strong>Tips:</strong> optional. In the Google Play and App Store versions, the
+    store handles and processes the payment under its own terms: the app
+    asks it for the prices and whether the purchase went through, and
+    never sees or stores your payment details. Other versions have a link
+    that opens Ko-fi in your browser.</li>
 <li>The app is not directed at children under 13.</li>
 <li>Changes to this policy will be posted here with a new date.</li>
 </ul>
@@ -58,35 +99,61 @@ developer.</p>
 </section>
 <section class="es" lang="es">
 <h1>Política de privacidad de theTabber</h1>
-<p><em>Última actualización: 23 de diciembre de 2026</em></p>
+<p><em>Última actualización: 31 de diciembre de 2026</em></p>
 <p>theTabber es una app gratuita, sin anuncios y sin cuentas, para leer y
 organizar tablaturas y partituras. La publica <strong>Eklectikapp</strong>, la
 marca de un desarrollador particular (en adelante, «yo»). Esta política
-explica qué datos maneja la app y adónde van.</p>
+explica qué datos maneja la app y adónde van. La grabadora, la cámara y
+la carpeta compartida llegan con la versión 1.0.0.</p>
 <h2>Resumen</h2>
 <ul>
 <li><strong>No recojo ningún dato tuyo.</strong> No hay cuentas, ni analítica, ni
     publicidad, ni informes de errores automáticos, ni servidores míos.</li>
 <li>Tus canciones, setlists, ajustes y archivos se guardan <strong>solo en tu
-    dispositivo</strong>.</li>
-<li>La app solo se conecta a internet cuando <strong>tú</strong> le pides buscar los
-    datos o la carátula de una canción. Entonces envía a MusicBrainz el
-    título, el artista y el álbum de esa canción.</li>
+    dispositivo</strong>, salvo que tú conectes una carpeta compartida para
+    tenerlos en todos tus dispositivos.</li>
+<li>La app solo se conecta a internet si <strong>tú</strong> le pides buscar los
+    datos o la carátula de una canción (envía a MusicBrainz el título, el
+    artista y el álbum) o si conectas tu cuenta de Dropbox para
+    sincronizar. En las versiones de Google Play y la App Store, además,
+    la tienda gestiona las propinas.</li>
 </ul>
 <h2>Datos que se quedan en tu dispositivo</h2>
 <ul>
 <li><strong>Biblioteca:</strong> los PDF, textos y ChordPro que importas, sus datos
     (título, artista, tono, capo, tempo…), colecciones, setlists y
-    carátulas. Se guardan en el almacenamiento privado de la app y se
-    borran al desinstalarla.</li>
+    carátulas. Se guardan en el almacenamiento de la app y, en móviles y
+    tablets, se borran al desinstalarla. En un ordenador pueden quedar
+    en tu carpeta de usuario: bórralos tú si no los quieres.</li>
 <li><strong>Copias de seguridad:</strong> solo se crean cuando tú lo pides y se
     guardan donde tú elijas.</li>
+<li><strong>Copia de seguridad del sistema:</strong> si la tienes activada en tu
+    móvil o tablet, Android (Google) o iOS (iCloud) pueden incluir los
+    datos de la app, también las grabaciones, en la copia de tu propia
+    cuenta. La gestiona el sistema, no la app; puedes desactivarla en
+    sus ajustes. Yo no tengo acceso a ella.</li>
 <li><strong>Micrófono (afinador):</strong> la app pide permiso para usar el micrófono
     solo cuando abres el afinador. El sonido se analiza en tiempo real
     en el propio dispositivo para calcular la nota; <strong>no se graba, no se
     guarda y no sale del dispositivo</strong>.</li>
+<li><strong>Micrófono (grabadora):</strong> solo graba cuando pulsas «Empezar a
+    grabar», mientras la app está a la vista y con un indicador en
+    pantalla. Las grabaciones se guardan con los demás datos de la app;
+    <strong>yo no las recibo</strong>. Puedes borrarlas una a una y, en móviles y
+    tablets, se borran al desinstalar la app. No entran en las copias de seguridad
+    que crea la app.</li>
+<li><strong>Cámara (grabadora):</strong> opcional. Solo se abre cuando pulsas «Grabar
+    con la cámara», con su imagen siempre a la vista, y se cierra al cerrar
+    el panel o salir de la app. Los vídeos se guardan y se borran igual
+    que las demás grabaciones.</li>
+<li><strong>Compartir una grabación:</strong> solo sale del dispositivo si tú la
+    compartes o la guardas en otro sitio. El vídeo lleva el sonido, la
+    imagen si usaste la cámara, el título y el artista de la canción y la
+    marca de theTabber. Lo que haga después la app que elijas se rige por
+    su propia política.</li>
 </ul>
 <h2>Datos que salen del dispositivo</h2>
+<h3>Buscar datos o carátulas</h3>
 <p>Solo cuando pulsas «Buscar datos en MusicBrainz» o «Buscar carátula en Internet» en una canción:</p>
 <table>
 <thead>
@@ -114,14 +181,45 @@ dirección IP de tu dispositivo. Las conexiones van cifradas (HTTPS).
 Yo no recibo ni guardo nada de esto. El uso que hacen MusicBrainz y el
 Cover Art Archive se rige por la
 <a href="https://metabrainz.org/privacy">política de privacidad de MetaBrainz</a>.</p>
-<p>Si no usas esas búsquedas, la app no se conecta a internet.</p>
+<h3>Carpeta compartida (sincronización)</h3>
+<p>Es opcional y está apagada hasta que la conectas en Ajustes → Carpeta
+compartida. Sirve para tener la misma biblioteca en tus dispositivos.</p>
+<ul>
+<li><strong>Qué se copia en tu carpeta:</strong> tus partituras, sus fichas y
+    carátulas, setlists, colecciones, anotaciones y ajustes de página, y
+    un identificador aleatorio de cada dispositivo.</li>
+<li><strong>Con Dropbox:</strong> todo eso va de tu dispositivo a <strong>tu propia cuenta
+    de Dropbox</strong>, cifrado en tránsito (HTTPS). La app solo puede ver su
+    carpeta (Aplicaciones/theTabber), no el resto de tu Dropbox. El
+    permiso y el correo de la cuenta, que se muestra en Ajustes, se
+    guardan en tu dispositivo. Lo que hace Dropbox con tus archivos se
+    rige por la <a href="https://www.dropbox.com/privacy">política de privacidad de Dropbox</a>.</li>
+<li><strong>Con una carpeta del ordenador:</strong> la app solo lee y escribe en esa
+    carpeta. Si la sincroniza otro programa (Google Drive, OneDrive…),
+    se rige por la política de ese servicio.</li>
+<li><strong>Yo no recibo nada</strong> de tus partituras ni de tu cuenta.</li>
+<li><strong>Para dejarlo:</strong> pulsa «Desconectar». Lo que ya está en la carpeta
+    sigue ahí hasta que lo borres tú; el permiso también se puede retirar
+    desde la configuración de Dropbox.</li>
+</ul>
+<h3>Propinas</h3>
+<p>Son opcionales. En las versiones de Google Play y la App Store, el pago
+lo hace y lo procesa la tienda con sus propias condiciones: la app le
+pregunta los precios y si la compra ha terminado, y no ve ni guarda tus
+datos de pago. En las demás versiones hay un enlace que abre Ko-fi en tu
+navegador.</p>
+<p>Si no usas esas búsquedas ni conectas Dropbox, la app no se conecta a
+internet, salvo esas consultas a la tienda.</p>
 <h2>Niños</h2>
 <p>La app no está dirigida a menores de 13 años y no recoge datos de
 nadie, tampoco de menores.</p>
 <h2>Tus derechos</h2>
 <p>Como no recojo ni guardo datos personales, no tengo datos tuyos que
-consultar, corregir o borrar. Para borrar todo lo que la app guarda,
-basta con desinstalarla.</p>
+consultar, corregir o borrar. Para borrar todo lo que la app guarda en
+el dispositivo, basta con desinstalarla (en un ordenador, borra también
+los datos que queden en tu carpeta de usuario). Si conectaste una carpeta
+compartida, borra también su contenido en Dropbox o en el ordenador. Lo
+que borras en la app pasa 30 días en la Papelera antes de eliminarse.</p>
 <h2>Cambios</h2>
 <p>Si la app cambia lo que hace con los datos, actualizaré esta página y
 la fecha de arriba antes de publicar esa versión.</p>
