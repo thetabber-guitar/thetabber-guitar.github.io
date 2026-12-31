@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de uso · theTabber</title>
+<meta name="description" content="Cómo usar theTabber: importar canciones, pasar página con un pedal, tono y capo, setlists, afinador, metrónomo, grabadora, sincronización y qué significa cada icono.">
+<link rel="canonical" href="https://thetabber-guitar.github.io/guia.html">
+<link rel="alternate" hreflang="es" href="https://thetabber-guitar.github.io/guia.html">
+<link rel="alternate" hreflang="en" href="https://thetabber-guitar.github.io/guide.html">
+<link rel="alternate" hreflang="x-default" href="https://thetabber-guitar.github.io/guide.html">
+<meta property="og:title" content="Guía de uso · theTabber">
+<meta property="og:description" content="Cómo usar theTabber: importar canciones, pasar página con un pedal, tono y capo, setlists, afinador, metrónomo, grabadora, sincronización y qué significa cada icono.">
+<meta property="og:image" content="https://thetabber-guitar.github.io/img/og.jpg">
+<meta name="theme-color" content="#0A0908">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="guide.css">
+<!-- La app abre esta página desde Ajustes: no cambiar su nombre ni los id
+     de las secciones, y no poner aquí enlaces de donativos (las tiendas no
+     los permiten). La otra versión es guide.html: mantener las dos iguales. -->
+</head>
+<body>
+<header class="top" id="top">
+  <a href="./?lang=es"><img src="img/logo.webp" alt="" width="40" height="42">theTabber</a>
+  <a href="guide.html" data-lang="en" lang="en" hreflang="en">English</a>
+</header>
+<div class="page">
+<nav aria-labelledby="toc-title">
+<details open>
+<summary id="toc-title">Contenido</summary>
+<ul>
+<li><a href="#start">Empezar</a></li>
+<li><a href="#bars">Los botones de cada pantalla</a></li>
+<li><a href="#library">Biblioteca</a></li>
+<li><a href="#read">Leer una canción</a></li>
+<li><a href="#key">Tono y capo</a></li>
+<li><a href="#autoscroll">Autoscroll</a></li>
+<li><a href="#loop">Repetir una sección</a></li>
+<li><a href="#live">Modo directo y pedal</a></li>
+<li><a href="#setlists">Setlists</a></li>
+<li><a href="#tuner">Afinador</a></li>
+<li><a href="#metronome">Metrónomo y ritmos de batería</a></li>
+<li><a href="#recorder">Grabarte y compartirlo</a></li>
+<li><a href="#sync">La misma biblioteca en todos tus dispositivos</a></li>
+<li><a href="#backup">Copia de seguridad y papelera</a></li>
+<li><a href="#settings">Ajustes</a></li>
+<li><a href="#help">Si algo no va</a></li>
+<li><a href="#icons">Todos los iconos</a></li>
+</ul>
+</details>
+</nav>
+<main>
+<h1>Guía de uso</h1>
+<p class="lead">Qué hace cada botón y cómo usar cada función. Vale para Android, iPhone, iPad, Windows y Linux, desde la versión 1.0.0.</p>
+<section id="start">
+<h2>Empezar</h2>
+<p>theTabber guarda tus tablaturas, letras con acordes y partituras, y te las enseña para tocar. No necesitas cuenta ni conexión.</p>
+<ol>
+<li><b>Importa tus canciones.</b> En la Biblioteca, toca <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#add"/></svg></span> <b>Importar</b></span> y elige uno o varios archivos. En el ordenador también puedes arrastrarlos a la ventana. En el móvil y la tablet puedes abrirlos con theTabber desde otra app.</li>
+<li><b>Abre una canción.</b> Toca su nombre en la lista.</li>
+<li><b>Pasa página.</b> Toca el lado derecho de la pantalla para avanzar y el izquierdo para volver.</li>
+<li><b>Ponte a tocar.</b> <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#slideshow"/></svg></span> <b>Modo</b></span><b> directo</b> quita los botones y deja solo la canción. Para salir, toca el centro.</li>
+</ol>
+<h3>Archivos que puedes importar</h3>
+<table><thead><tr><th>Tipo</th><th>Extensiones</th></tr></thead><tbody>
+<tr><td>PDF</td><td>.pdf</td></tr>
+<tr><td>Letra con acordes (ChordPro)</td><td>.cho, .crd, .pro, .chopro, .chordpro</td></tr>
+<tr><td>Texto y tablatura en texto</td><td>.txt, .tab</td></tr>
+<tr><td>MusicXML</td><td>.musicxml, .mxl, .xml</td></tr>
+<tr><td>Guitar Pro</td><td>.gp, .gpx, .gp5, .gp4, .gp3</td></tr>
+</tbody></table>
+<p>La app trabaja con una copia: tus archivos originales no se tocan. Si importas dos veces el mismo, no se duplica.</p>
+</section>
+<section id="bars">
+<h2>Los botones de cada pantalla</h2>
+<p>Toca un botón para ir a su explicación. Si en tu pantalla no caben todos, los que faltan están en <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#more_vert"/></svg></span> <b>Más</b></span><b> opciones</b>, con su nombre al lado. En iPhone y iPad ese botón es <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#more_horiz"/></svg></span>. Un botón con fondo de color está activo.</p>
+<h3>Biblioteca</h3>
+<ul class="bar">
+<li><a href="#read"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#dark_mode_outlined"/></svg><span>Modo oscuro</span></a></li>
+<li><a href="#tuner"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#fork"/></svg><span>Afinador</span></a></li>
+<li><a href="#library"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#sort"/></svg><span>Ordenar</span></a></li>
+<li><a href="#library"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#view_agenda_outlined"/></svg><span>Agrupar</span></a></li>
+<li><a href="#library"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#star_border"/></svg><span>Favorito</span></a></li>
+<li><a href="#details"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit_note"/></svg><span>Editar datos</span></a></li>
+<li><a href="#start"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#add"/></svg><span>Importar</span></a></li>
+</ul>
+<h3>PDF</h3>
+<ul class="bar">
+<li><a href="#pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#chrome_reader_mode_outlined"/></svg><span>Modo de lectura</span></a></li>
+<li><a href="#pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#crop"/></svg><span>Recorte automático</span></a></li>
+<li><a href="#metronome"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#metronome"/></svg><span>Metrónomo</span></a></li>
+<li><a href="#recorder"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#mic_none"/></svg><span>Grabar</span></a></li>
+<li><a href="#loop"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#repeat"/></svg><span>Repetir sección</span></a></li>
+<li><a href="#annotate"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit_outlined"/></svg><span>Anotar</span></a></li>
+<li><a href="#live"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#slideshow"/></svg><span>Modo directo</span></a></li>
+<li><a href="#pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#grid_view_outlined"/></svg><span>Páginas</span></a></li>
+<li><a href="#read"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#dark_mode_outlined"/></svg><span>Modo oscuro</span></a></li>
+<li><a href="#pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#more_vert"/></svg><span>Más opciones</span></a></li>
+</ul>
+<h3>Letra con acordes</h3>
+<ul class="bar">
+<li><a href="#size"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#text_decrease"/></svg><span>Letra más pequeña</span></a></li>
+<li><a href="#size"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#text_increase"/></svg><span>Letra más grande</span></a></li>
+<li><a href="#autoscroll"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#keyboard_double_arrow_down"/></svg><span>Autoscroll</span></a></li>
+<li><a href="#loop"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#repeat"/></svg><span>Repetir sección</span></a></li>
+<li><a href="#metronome"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#metronome"/></svg><span>Metrónomo</span></a></li>
+<li><a href="#recorder"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#mic_none"/></svg><span>Grabar</span></a></li>
+<li><a href="#key"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#accidentals"/></svg><span>Tono y capo</span></a></li>
+<li><a href="#live"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#slideshow"/></svg><span>Modo directo</span></a></li>
+<li><a href="#read"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#dark_mode_outlined"/></svg><span>Modo oscuro</span></a></li>
+<li><a href="#tuner"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#fork"/></svg><span>Afinador</span></a></li>
+<li><a href="#details"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit_note"/></svg><span>Editar datos</span></a></li>
+</ul>
+<h3>Partitura (Guitar Pro y MusicXML)</h3>
+<ul class="bar">
+<li><a href="#notation"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#layers_outlined"/></svg><span>Pista</span></a></li>
+<li><a href="#notation"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#clef"/></svg><span>Notación</span></a></li>
+<li><a href="#size"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#zoom_out"/></svg><span>Reducir</span></a></li>
+<li><a href="#size"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#zoom_in"/></svg><span>Ampliar</span></a></li>
+<li><a href="#autoscroll"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#keyboard_double_arrow_down"/></svg><span>Autoscroll</span></a></li>
+<li><a href="#loop"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#repeat"/></svg><span>Repetir sección</span></a></li>
+<li><a href="#metronome"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#metronome"/></svg><span>Metrónomo</span></a></li>
+<li><a href="#recorder"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#mic_none"/></svg><span>Grabar</span></a></li>
+<li><a href="#key"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#accidentals"/></svg><span>Tono y capo</span></a></li>
+<li><a href="#live"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#slideshow"/></svg><span>Modo directo</span></a></li>
+<li><a href="#read"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#dark_mode_outlined"/></svg><span>Modo oscuro</span></a></li>
+<li><a href="#tuner"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#fork"/></svg><span>Afinador</span></a></li>
+<li><a href="#details"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit_note"/></svg><span>Editar datos</span></a></li>
+</ul>
+<p>En el ordenador, deja el ratón quieto sobre un botón para ver su nombre. En pantalla táctil, mantenlo pulsado. Y al final de esta página está la <a href="#icons">lista de todos los iconos</a>, con buscador.</p>
+</section>
+<section id="library">
+<h2>Biblioteca</h2>
+<figure><img src="img/guide/library-es.webp" alt="La Biblioteca, con las canciones agrupadas por título" width="400" height="760" loading="lazy"><figcaption>La Biblioteca, con las canciones agrupadas por título</figcaption></figure>
+<p>Es la pantalla de inicio. En el móvil, los cuatro apartados están abajo; en pantallas anchas, a la izquierda: <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#library_music_outlined"/></svg></span> <b>Biblioteca</b></span>, <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#queue_music"/></svg></span> <b>Setlists</b></span>, <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#collections_bookmark_outlined"/></svg></span> <b>Colecciones</b></span> y <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#settings_outlined"/></svg></span> <b>Ajustes</b></span>.</p>
+<h3>Encontrar una canción</h3>
+<ul>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#search"/></svg></span> <b>Buscar</b></span> mira el título, el artista, el álbum, el género y también la letra. Si encuentra tus palabras dentro de un PDF, lo abre por esa página. Los PDF escaneados son imágenes y no tienen texto que buscar.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#sort"/></svg></span> <b>Ordenar</b></span> por título, artista, álbum, género, afinación o fecha de importación.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#view_agenda_outlined"/></svg></span> <b>Agrupar</b></span> separa la lista en grupos según ese orden, o la deja seguida.</li>
+<li>Los filtros de debajo del buscador enseñan solo tus favoritos, un género, una afinación o una etiqueta. Aparecen cuando alguna canción tiene ese dato.</li>
+<li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#star_border"/></svg></span> marca una canción como favorita.</li>
+</ul>
+<h3 id="chords">Tocar con los acordes que ya sabes</h3>
+<figure><img src="img/guide/chords-es.webp" alt="Los acordes en verde los controlas; los rojos, los evitas" width="400" height="760" loading="lazy"><figcaption>Los acordes en verde los controlas; los rojos, los evitas</figcaption></figure>
+<p>theTabber detecta los acordes de tus canciones. Toca <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#music_note"/></svg></span> <b>Acordes</b></span> y marca cada uno: un toque lo pone en verde (lo controlas o lo estás aprendiendo), otro en rojo (lo evitas) y otro lo deja neutro.</p>
+<ul>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#verified_outlined"/></svg></span> <b>Solo</b></span><b> acordes verdes</b>: canciones que ya puedes tocar enteras.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#school_outlined"/></svg></span> <b>Con</b></span><b> algún verde</b>: canciones para practicar lo que estás aprendiendo.</li>
+</ul>
+<p>Las canciones con algún acorde rojo no salen nunca. Tampoco las que no tienen acordes detectados: puedes escribirlos en los datos de la canción.</p>
+<h3 id="details">Datos de la canción</h3>
+<figure><img src="img/guide/details-es.webp" alt="Los datos de una canción" width="400" height="760" loading="lazy"><figcaption>Los datos de una canción</figcaption></figure>
+<p><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit_note"/></svg></span> <b>Editar</b></span><b> datos</b> abre su ficha: título, artista, álbum, año, género, afinación, capo, tono, BPM, compás, acordes y etiquetas. No es solo para ordenar: el afinador, el metrónomo, el autoscroll y los avisos de las setlists usan esos datos.</p>
+<ul>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#travel_explore"/></svg></span> <b>Buscar</b></span><b> datos en MusicBrainz</b> rellena álbum, año y género a partir del título y el artista. Necesita conexión.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#image_search"/></svg></span> <b>Buscar</b></span><b> carátula en Internet</b> y <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#add_photo_alternate_outlined"/></svg></span> <b>Elegir</b></span><b> imagen</b> le ponen carátula. <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#hide_image_outlined"/></svg></span> la quita.</li>
+</ul>
+<h3>Varias canciones a la vez</h3>
+<figure><img src="img/guide/select-es.webp" alt="Dos canciones seleccionadas" width="400" height="760" loading="lazy"><figcaption>Dos canciones seleccionadas</figcaption></figure>
+<p>Mantén pulsada una canción para seleccionarla y toca las demás. Arriba aparecen los botones para <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#select_all"/></svg></span> seleccionar todo, <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit_note"/></svg></span> editar los datos de todas, <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#playlist_add"/></svg></span> añadirlas a una setlist, <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#bookmark_add_outlined"/></svg></span> añadirlas a una colección o <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#delete_outline"/></svg></span> eliminarlas.</p>
+<h3 id="collections">Colecciones</h3>
+<p>Una colección agrupa canciones como tú quieras: «Para aprender», «Acústicas», «Clase de los martes»… Una canción puede estar en varias. Arrastra <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#drag_indicator"/></svg></span> para cambiar el orden. <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#remove_circle_outline"/></svg></span> saca la canción de la colección, pero sigue en tu biblioteca. En <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#more_vert"/></svg></span> puedes añadir la colección entera a una setlist.</p>
+</section>
+<section id="read">
+<h2>Leer una canción</h2>
+<p>En los tres visores (PDF, texto y partitura), la pantalla se divide en tres zonas:</p>
+<div class="zones"><span>Atrás</span><span>Mostrar u ocultar los botones</span><span>Adelante</span></div>
+<p>theTabber recuerda por dónde ibas en cada canción. <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#dark_mode_outlined"/></svg></span> <b>Modo</b></span><b> oscuro</b> cambia toda la app para tocar en sitios con poca luz; <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#light_mode_outlined"/></svg></span> vuelve al claro. En modo oscuro las páginas de los PDF también se oscurecen: si no lo quieres, quítalo en Ajustes.</p>
+<h3 id="pdf">PDF</h3>
+<ul>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#chrome_reader_mode_outlined"/></svg></span> <b>Modo</b></span><b> de lectura</b>. <b>Una página</b>; <b>Dos páginas</b>, una al lado de la otra; o <b>Media página</b>: al avanzar cambia primero la mitad de arriba, y así lees el final de una página y el principio de la siguiente a la vez.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#crop"/></svg></span> <b>Recorte</b></span><b> automático</b> quita los márgenes en blanco de todas las páginas para que la música se vea más grande. Tócalo otra vez para quitarlo.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#grid_view_outlined"/></svg></span> <b>Páginas</b></span> enseña las miniaturas para saltar a una.</li>
+<li><b>Zoom</b>: pellizca con dos dedos. En el ordenador, usa <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#zoom_in"/></svg></span> <b>Zoom</b></span>. <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#fit_screen_outlined"/></svg></span> vuelve a la página entera.</li>
+<li>En <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#more_vert"/></svg></span> puedes rotar una página o todas, y recortar los márgenes a mano. <b>Quitar rotación y recorte</b> lo deja como al principio.</li>
+</ul>
+<h3 id="annotate">Anotar un PDF</h3>
+<figure><img src="img/guide/annotate-es.webp" alt="Las herramientas para anotar" width="432" height="821" loading="lazy"><figcaption>Las herramientas para anotar</figcaption></figure>
+<p>Toca <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit_outlined"/></svg></span> <b>Anotar</b></span> y dibuja con el dedo, el lápiz o el ratón. Elige un color, <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#highlight"/></svg></span> el resaltador o <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#eraser"/></svg></span> el borrador. <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#undo"/></svg></span> y <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#redo"/></svg></span> deshacen y rehacen. Toca <b>Hecho</b> para volver a pasar páginas.</p>
+<p>Las anotaciones se guardan solas y no cambian el PDF original. En <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#more_vert"/></svg></span> puedes <b>exportar el PDF original</b> o <b>una copia anotada</b> para compartirla o imprimirla.</p>
+<h3 id="size">Letra con acordes y partituras</h3>
+<p>Aquí la canción se desplaza en vez de pasar páginas. En las de texto, <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#text_decrease"/></svg></span> <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#text_increase"/></svg></span> cambian el tamaño de la letra; en las partituras, <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#zoom_out"/></svg></span> <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#zoom_in"/></svg></span> cambian el tamaño de la música. También puedes pellizcar con dos dedos.</p>
+<h3 id="notation">Pentagrama, tablatura o los dos</h3>
+<figure><img src="img/guide/notation-es.webp" alt="Pentagrama y tablatura a la vez" width="400" height="760" loading="lazy"><figcaption>Pentagrama y tablatura a la vez</figcaption></figure>
+<p>En los archivos de Guitar Pro y MusicXML, <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#clef"/></svg></span> <b>Notación</b></span> elige qué ves: tablatura, pentagrama y tablatura, o solo pentagrama. Si hay dos voces, la segunda va en otro color.</p>
+<p>Si el archivo tiene varios instrumentos, <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#layers_outlined"/></svg></span> <b>Pista</b></span> elige cuál lees.</p>
+</section>
+<section id="key">
+<h2>Tono y capo</h2>
+<figure><img src="img/guide/key-es.webp" alt="Dos semitonos por encima del original" width="400" height="760" loading="lazy"><figcaption>Dos semitonos por encima del original</figcaption></figure>
+<p><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#accidentals"/></svg></span> <b>Tono</b></span><b> y capo</b> cambia los acordes y los trastes de las canciones de texto y las partituras. En un PDF no se puede, porque la página es una imagen fija.</p>
+<ul>
+<li><b>Transportar</b> sube o baja lo que suena, semitono a semitono. Úsalo para adaptar la canción a tu voz.</li>
+<li><b>Capo</b> cambia los acordes que tocas sin cambiar cómo suena la canción.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#auto_fix_high"/></svg></span> <b>Sugerir</b></span><b> capo</b> busca el traste con el que hay menos acordes con cejilla.</li>
+<li><b>Restablecer</b> vuelve al original.</li>
+</ul>
+<p>El cambio se recuerda en cada canción, y el botón se queda con fondo de color para que sepas que no estás leyendo el original.</p>
+</section>
+<section id="autoscroll">
+<h2>Autoscroll</h2>
+<figure><img src="img/guide/autoscroll-es.webp" alt="El autoscroll en marcha, con su velocidad" width="400" height="760" loading="lazy"><figcaption>El autoscroll en marcha, con su velocidad</figcaption></figure>
+<p><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#keyboard_double_arrow_down"/></svg></span> <b>Autoscroll</b></span> desplaza la canción sola mientras tocas. Está en las canciones de texto y en las partituras. Mientras se mueve, <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#remove"/></svg></span> y <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#add"/></svg></span> la hacen ir más lenta o más rápida, y <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#pause"/></svg></span> la para. También se para si arrastras la pantalla.</p>
+<p>La velocidad sale de la duración de la canción o, si no la tiene, de su BPM. Si no hay ninguno de los dos, supone tres minutos: pon el BPM en <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit_note"/></svg></span> <b>Editar</b></span><b> datos</b> y acertará más. Tu ajuste se guarda con cada canción.</p>
+</section>
+<section id="loop">
+<h2>Repetir una sección</h2>
+<figure><img src="img/guide/loop-es.webp" alt="Los compases 1 y 2, en bucle" width="400" height="760" loading="lazy"><figcaption>Los compases 1 y 2, en bucle</figcaption></figure>
+<p><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#repeat"/></svg></span> <b>Repetir</b></span><b> sección</b> practica un trozo en bucle.</p>
+<ol>
+<li>Toca <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#repeat"/></svg></span>.</li>
+<li>Toca el primer compás del trozo y después el último. En las canciones de texto eliges líneas; en un PDF, páginas.</li>
+<li>Toca <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#play_arrow"/></svg></span> para que empiece a moverse. <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#remove"/></svg></span> y <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#add"/></svg></span> cambian la velocidad.</li>
+</ol>
+<p><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit_outlined"/></svg></span> elige otro trozo y <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#close"/></svg></span> quita la repetición. El trozo se guarda con la canción: la próxima vez, al tocar <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#repeat"/></svg></span>, vuelve el mismo. En un PDF no hay velocidad: al pasar de la última página del trozo, vuelves a la primera.</p>
+</section>
+<section id="live">
+<h2>Modo directo y pedal</h2>
+<figure><img src="img/guide/live-es.webp" alt="Modo directo: la canción, y abajo lo justo para no perderte" width="400" height="760" loading="lazy"><figcaption>Modo directo: la canción, y abajo lo justo para no perderte</figcaption></figure>
+<p><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#slideshow"/></svg></span> <b>Modo</b></span><b> directo</b> deja la pantalla entera para la canción. Abajo queda una etiqueta pequeña con el título, por dónde vas, la afinación y el capo. La pantalla no se apaga mientras estás en este modo. Para salir, toca el centro o pulsa Esc.</p>
+<h3 id="pedal">Pasar página con un pedal</h3>
+<ol>
+<li>Pon el pedal en modo teclado. Cómo se hace depende del pedal: mira sus instrucciones.</li>
+<li>Emparéjalo por Bluetooth en los ajustes de tu dispositivo.</li>
+<li>Abre una canción y pisa. La mayoría funciona sin configurar nada.</li>
+</ol>
+<p>Está probado con el M-VAVE Chocolate Plus en «Keyboard Mode A», que se elige en su app MIDI Suite: A y C retroceden, B y D avanzan. Los pedales en modo MIDI no funcionan todavía.</p>
+<h3>Asignar otros botones</h3>
+<figure><img src="img/guide/pedal-es.webp" alt="Pedal y teclado, en Ajustes" width="400" height="760" loading="lazy"><figcaption>Pedal y teclado, en Ajustes</figcaption></figure>
+<p>En Ajustes, abre <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#keyboard_outlined"/></svg></span> <b>Pedal</b></span><b> y teclado</b>. Cada acción tiene un botón <b>Asignar</b>: elige si es al pulsar, al mantener o con doble pulsación, y pisa el pedal. <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#sensors"/></svg></span> <b>Probar</b></span> enseña qué recibe la app cada vez que pisas.</p>
+<p>Con los perfiles puedes tener asignaciones distintas, por ejemplo una para cada pedal. Estas son las teclas de serie:</p>
+<table><thead><tr><th>Tecla</th><th>Qué hace</th></tr></thead><tbody>
+<tr><td><kbd>→</kbd> <kbd>↓</kbd> <kbd>AvPág</kbd> <kbd>Espacio</kbd></td><td>Página siguiente</td></tr>
+<tr><td><kbd>←</kbd> <kbd>↑</kbd> <kbd>RePág</kbd></td><td>Página anterior</td></tr>
+<tr><td><kbd>Inicio</kbd> <kbd>Fin</kbd></td><td>Primera y última página</td></tr>
+<tr><td><kbd>Intro</kbd> <kbd>Retroceso</kbd></td><td>Canción siguiente y anterior de la setlist</td></tr>
+<tr><td><kbd>Esc</kbd></td><td>Mostrar u ocultar los botones</td></tr>
+<tr><td><kbd>M</kbd></td><td>Arrancar o parar el metrónomo</td></tr>
+<tr><td><kbd>T</kbd></td><td>Abrir o cerrar el afinador</td></tr>
+</tbody></table>
+<p>También puedes asignar las medias páginas, el autoscroll y su velocidad, repetir sección, anotar, deshacer y rehacer, y el modo oscuro.</p>
+</section>
+<section id="setlists">
+<h2>Setlists</h2>
+<figure><img src="img/guide/setlist-es.webp" alt="Una setlist con sus avisos entre canciones" width="400" height="760" loading="lazy"><figcaption>Una setlist con sus avisos entre canciones</figcaption></figure>
+<p>Una setlist es una lista de canciones en orden, para un ensayo o un concierto. Créala en <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#queue_music"/></svg></span> <b>Setlists</b></span> con <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#add"/></svg></span> <b>Nueva</b></span><b> setlist</b> y añade canciones con <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#playlist_add"/></svg></span>.</p>
+<ul>
+<li>Arrastra <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#drag_indicator"/></svg></span> para cambiar el orden.</li>
+<li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#warning_amber"/></svg></span> avisa cuando entre dos canciones cambia la afinación o el capo.</li>
+<li>En el <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#more_vert"/></svg></span> de cada canción puedes escribir una nota («empieza el bajo») y elegir en qué página empieza.</li>
+<li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#add_photo_alternate_outlined"/></svg></span> pone una imagen a la setlist y <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#drive_file_rename_outline"/></svg></span> le cambia el nombre.</li>
+</ul>
+<p><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#play_arrow"/></svg></span> <b>Tocar</b></span> la abre en modo directo. Al pasar de la última página de una canción se abre la siguiente. Si cambia la afinación, sale un aviso al empezar: tócalo y se abre el afinador con la afinación nueva. Fuera del modo directo, <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#skip_previous"/></svg></span> y <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#skip_next"/></svg></span> cambian de canción.</p>
+</section>
+<section id="tuner">
+<h2>Afinador</h2>
+<figure><img src="img/guide/tuner-es.webp" alt="La quinta cuerda, un poco baja" width="400" height="760" loading="lazy"><figcaption>La quinta cuerda, un poco baja</figcaption></figure>
+<p><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#fork"/></svg></span> <b>Afinador</b></span> escucha con el micrófono: toca una cuerda cada vez. En verde está afinada; si está grave, tensa la cuerda, y si está aguda, aflójala. Se abre desde la Biblioteca, desde cualquier canción y con la tecla <kbd>T</kbd>.</p>
+<ul>
+<li><b>Afinación</b>: estándar, Drop D, medio tono abajo, un tono abajo, Drop C, DADGAD, Open G, Open D, Open E o la que tú escribas. Si la canción tiene afinación, se abre con ella.</li>
+<li><b>Cromático</b> mide la nota más cercana, sin fijarse en las cuerdas. Sirve para cualquier instrumento.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#speed"/></svg></span> <b>Aguja</b></span> o <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#album_outlined"/></svg></span> <b>Estroboscópico</b></span>: en el segundo, el disco se queda quieto cuando la cuerda está afinada.</li>
+<li><b>Una cuerda concreta</b>: tócala en la pantalla para fijarla. Si no, la app detecta cuál suena y la marca con <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#graphic_eq"/></svg></span>.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#volume_off_outlined"/></svg></span> <b>Tono</b></span><b> de referencia</b>: actívalo y, al tocar una cuerda en la pantalla, oirás su nota para afinar de oído.</li>
+<li><b>La de referencia</b>: <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#remove"/></svg></span> y <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#add"/></svg></span> lo cambian entre 430 y 450 Hz. Toca el número para volver a 440.</li>
+</ul>
+<p>Con el pedal, página siguiente y anterior recorren las cuerdas. El afinador no graba ni envía el sonido.</p>
+</section>
+<section id="metronome">
+<h2>Metrónomo y ritmos de batería</h2>
+<figure><img src="img/guide/metronome-es.webp" alt="El metrónomo con el ritmo de rock" width="400" height="760" loading="lazy"><figcaption>El metrónomo con el ritmo de rock</figcaption></figure>
+<p><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#metronome"/></svg></span> <b>Metrónomo</b></span> abre el panel con el BPM y el compás de la canción. <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#play_arrow"/></svg></span> arranca y <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#stop"/></svg></span> para. Puedes cerrar el panel y sigue sonando.</p>
+<ul>
+<li><b>Tempo</b>: <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#remove"/></svg></span>, <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#add"/></svg></span>, la barra, o toca <b>Tap</b> varias veces al ritmo de la canción. Va de 30 a 300 BPM.</li>
+<li><b>Compás</b>: 2/4, 3/4, 4/4, 5/4, 6/8, 7/8, 9/8 o 12/8.</li>
+<li><b>Clic o batería</b>: en la lista que pone «Clic» puedes elegir un ritmo. En 4/4 hay rock, pop, balada, disco, funk, punk, country, shuffle, swing, bossa nova y reggae; los demás compases tienen los suyos.</li>
+<li><b>Acentos</b>: con el clic, toca cada punto para que ese pulso sea fuerte, medio, normal o silencio.</li>
+<li><b>Subdivisiones</b>: con el clic, corcheas, tresillos o semicorcheas.</li>
+</ul>
+<p><b>Guardar en la canción</b> deja puestos ese tempo, ese compás y ese ritmo para la próxima vez. Si prefieres verlo sin oírlo, apaga <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#volume_up_outlined"/></svg></span> <b>Sonido</b></span><b> del metrónomo</b> en Ajustes.</p>
+</section>
+<section id="recorder">
+<h2>Grabarte y compartirlo</h2>
+<figure><img src="img/guide/recorder-es.webp" alt="La grabadora, abierta sobre la canción" width="400" height="760" loading="lazy"><figcaption>La grabadora, abierta sobre la canción</figcaption></figure>
+<ol>
+<li>Abre una canción y toca <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#mic_none"/></svg></span> <b>Grabar</b></span>.</li>
+<li>Toca <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#mic"/></svg></span> para grabar el sonido, o <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#videocam_outlined"/></svg></span> para grabarte con la cámara. Con la cámara, <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#fiber_manual_record"/></svg></span> empieza a grabar y <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#cameraswitch_outlined"/></svg></span> cambia entre la delantera y la trasera.</li>
+<li>Toca. Puedes pasar página mientras grabas.</li>
+<li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#stop_circle"/></svg></span> para y guarda. Toca <b>Abrir</b> para escucharla.</li>
+</ol>
+<p>Al abrir una grabación puedes elegir qué parte se comparte moviendo los dos extremos de la barra. <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#share"/></svg></span> <b>Compartir</b></span><b> vídeo</b> prepara un vídeo con el título de la canción y la marca de theTabber, listo para Instagram o TikTok. <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#save_alt"/></svg></span> <b>Guardar</b></span><b> vídeo</b> lo deja en tu dispositivo. Si grabaste solo sonido, también puedes compartir solo el audio.</p>
+<ul>
+<li>Todas están en <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#video_library_outlined"/></svg></span> <b>Grabaciones</b></span>, desde el panel de la grabadora o en Ajustes.</li>
+<li>La cámara funciona en Android, iPhone y iPad. En el ordenador se graba solo el sonido, y en Linux las grabaciones se guardan, pero no se comparten.</li>
+<li>Si el metrónomo suena por el altavoz, también se graba. Con auriculares, no.</li>
+<li>Las grabaciones se quedan en tu dispositivo hasta que las compartas. No entran en la copia de seguridad ni en la carpeta compartida.</li>
+</ul>
+</section>
+<section id="sync">
+<h2>La misma biblioteca en todos tus dispositivos</h2>
+<figure><img src="img/guide/sync-es.webp" alt="Carpeta compartida, antes de conectar" width="400" height="760" loading="lazy"><figcaption>Carpeta compartida, antes de conectar</figcaption></figure>
+<p>En Ajustes, <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#cloud_sync_outlined"/></svg></span> <b>Carpeta</b></span><b> compartida</b> mantiene iguales tus canciones, setlists, colecciones y anotaciones en el móvil, la tablet y el ordenador.</p>
+<ol>
+<li>Toca <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#cloud_outlined"/></svg></span> <b>Conectar</b></span><b> Dropbox</b>. Se abre Dropbox en el navegador.</li>
+<li>Da permiso y copia el código que aparece.</li>
+<li>Vuelve a theTabber y pégalo con <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#content_paste"/></svg></span>.</li>
+<li>Repite lo mismo en tus otros dispositivos, con la misma cuenta.</li>
+</ol>
+<p>En el ordenador también puedes <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#folder_open_outlined"/></svg></span> <b>elegir</b></span><b> una carpeta</b> que ya sincronices con otro programa, como Google Drive u OneDrive.</p>
+<ul>
+<li>Se sincroniza al abrir la app, al volver a ella y poco después de cada cambio. <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#sync"/></svg></span> <b>Sincronizar</b></span><b> ahora</b> lo hace al momento.</li>
+<li>Puedes dejar archivos nuevos en la carpeta desde fuera de la app. Con <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#playlist_add_check"/></svg></span> <b>Importar</b></span><b> automáticamente lo nuevo</b> entran solos; si lo apagas, la Biblioteca te avisa y decides tú.</li>
+<li>Para quitar una canción de todas partes, elimínala en la app. Si solo borras su archivo de la carpeta, theTabber lo vuelve a subir.</li>
+<li>El tema, el tamaño de letra, el modo de lectura y el pedal son propios de cada dispositivo.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#link_off"/></svg></span> <b>Desconectar</b></span> deja de sincronizar y no borra nada.</li>
+</ul>
+</section>
+<section id="backup">
+<h2>Copia de seguridad y papelera</h2>
+<ul>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#backup_outlined"/></svg></span> <b>Crear</b></span><b> copia de seguridad</b> guarda en un archivo ZIP las canciones, setlists, colecciones, anotaciones, controles y ajustes. Las grabaciones no entran: guárdalas aparte.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#settings_backup_restore"/></svg></span> <b>Restaurar</b></span><b> copia de seguridad</b> sustituye la biblioteca que tengas por la de la copia. Lo que no esté en la copia se pierde.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#delete_outline"/></svg></span> <b>Papelera</b></span> guarda 30 días las canciones eliminadas. Al recuperar una vuelve con sus datos y anotaciones, pero no a las setlists y colecciones en las que estaba. <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#delete_forever_outlined"/></svg></span> la vacía para siempre.</li>
+</ul>
+<p>Haz una copia antes de cambiar de dispositivo o de desinstalar la app: en móviles y tablets, al desinstalarla se borra tu biblioteca.</p>
+</section>
+<section id="settings">
+<h2>Ajustes</h2>
+<figure><img src="img/guide/settings-es.webp" alt="El principio de Ajustes" width="400" height="760" loading="lazy"><figcaption>El principio de Ajustes</figcaption></figure>
+<ul>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#dark_mode_outlined"/></svg></span> <b>Tema</b></span>: claro, oscuro o el de tu sistema.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#invert_colors_outlined"/></svg></span> <b>Oscurecer</b></span><b> las páginas PDF en modo oscuro</b>.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#chrome_reader_mode_outlined"/></svg></span> <b>Modo</b></span><b> de lectura por defecto</b>: para las canciones que abras por primera vez. Cada una recuerda después el suyo.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#auto_stories_outlined"/></svg></span> <b>Avance</b></span><b> en dos páginas</b>: de dos en dos o de una en una.</li>
+<li><span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#light_mode_outlined"/></svg></span> <b>Pantalla</b></span><b> siempre encendida en modo directo</b>.</li>
+</ul>
+<p>El idioma es el de tu dispositivo: español si lo tienes en español, e inglés en los demás casos.</p>
+</section>
+<section id="help">
+<h2>Si algo no va</h2>
+<h3>El afinador o la grabadora no oyen nada</h3>
+<p>La app necesita permiso para usar el micrófono. Dáselo en los ajustes de tu dispositivo. En Windows está en Configuración, Privacidad y seguridad, Micrófono: permite también las aplicaciones de escritorio.</p>
+<h3>El pedal no hace nada</h3>
+<p>Comprueba que está en modo teclado y conectado, y mira en Ajustes, Pedal y teclado, <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#sensors"/></svg></span> <b>Probar</b></span> si llega algo al pisar. Si no llega nada, prueba otro modo de teclado del pedal. Algunas tabletas antiguas no reconocen estos pedales como teclado.</p>
+<h3>El buscador no encuentra la letra de un PDF</h3>
+<p>Ese PDF será un escaneado, sin texto dentro. Ponle el título, el artista y las etiquetas en <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit_note"/></svg></span> <b>Editar</b></span><b> datos</b> para encontrarlo por ahí.</p>
+<h3>Una canción no está en mi otro dispositivo</h3>
+<p>Abre theTabber en los dos con conexión y toca <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#sync"/></svg></span> <b>Sincronizar</b></span><b> ahora</b>. Si sale <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#cloud_off_outlined"/></svg></span>, Dropbox ha dejado de dar acceso: toca <b>Volver a conectar</b>.</p>
+<h3>No veo algo de lo que cuenta esta guía</h3>
+<p>La guía describe la versión 1.0.0. Mira la tuya en Ajustes, <span class="nb"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#info_outline"/></svg></span> <b>Sobre</b></span><b> theTabber</b>, y actualízala si es anterior.</p>
+<p>¿Sigue sin ir, o echas algo en falta? Escribe a <a href="mailto:esteban.serrano+thetabberguitar@gmail.com">esteban.serrano+thetabberguitar@gmail.com</a>. Di qué dispositivo usas y qué versión tienes.</p>
+</section>
+<section id="icons">
+<h2>Todos los iconos</h2>
+<p class="find" hidden><label for="find">Buscar un icono por su nombre</label><input id="find" type="search" autocomplete="off"></p>
+<p id="none" hidden role="status">Ningún icono coincide con la búsqueda.</p>
+<div class="group">
+<h3>Navegación</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#library_music_outlined"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#library_music"/></svg></span><span><a href="#library">Biblioteca</a><small>Todas tus canciones</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#queue_music"/></svg></span><span><a href="#setlists">Setlists</a><small>Listas para tocar</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#collections_bookmark_outlined"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#collections_bookmark"/></svg></span><span><a href="#collections">Colecciones</a><small>Canciones agrupadas a tu gusto</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#settings_outlined"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#settings"/></svg></span><span><a href="#settings">Ajustes</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#arrow_back"/></svg></span><span><a href="#bars">Atrás</a><small>Volver a la pantalla anterior</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#more_vert"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#more_horiz"/></svg></span><span><a href="#bars">Más opciones</a><small>El resto de botones y del menú</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#dark_mode_outlined"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#light_mode_outlined"/></svg></span><span><a href="#read">Modo oscuro o claro</a><small>Enseña el modo al que vas a cambiar</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#close"/></svg></span><span><b>Cerrar</b><small>También limpia la búsqueda y quita la repetición</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#add"/></svg></span><span><b>Añadir o subir</b><small>Importar, crear, y subir tempo, tono o velocidad</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#remove"/></svg></span><span><b>Bajar</b><small>Bajar tempo, tono o velocidad</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#check"/></svg></span><span><b>Elegido</b><small>Opción marcada en filtros y menús</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#chevron_right"/></svg></span><span><a href="#settings">Entrar</a><small>Abre otra pantalla de Ajustes</small></span></li>
+</ul>
+</div>
+<div class="group">
+<h3>Biblioteca</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#search"/></svg></span><span><a href="#library">Buscar</a><small>Título, artista, álbum, género o letra</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#sort"/></svg></span><span><a href="#library">Ordenar</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#view_list"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#view_agenda_outlined"/></svg></span><span><a href="#library">Agrupar</a><small>Con grupos o lista sin grupos</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#star_border"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#star"/></svg></span><span><a href="#library">Favorito</a><small>Relleno si ya lo es</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit_note"/></svg></span><span><a href="#details">Editar datos</a><small>De una canción o de varias</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#music_note"/></svg></span><span><a href="#chords">Filtro de acordes</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#check_circle"/></svg></span><span><a href="#library">Canción seleccionada</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#select_all"/></svg></span><span><a href="#library">Seleccionar todo</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#playlist_add"/></svg></span><span><a href="#setlists">Añadir a setlist</a><small>También añade canciones a una setlist o colección</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#bookmark_add_outlined"/></svg></span><span><a href="#collections">Añadir a colección</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#delete_outline"/></svg></span><span><a href="#backup">Eliminar</a><small>En Ajustes, la papelera</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#delete_forever_outlined"/></svg></span><span><a href="#backup">Vaciar papelera</a><small>Borrado definitivo</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#travel_explore"/></svg></span><span><a href="#details">Buscar datos en internet</a><small>En MusicBrainz</small></span></li>
+</ul>
+</div>
+<div class="group">
+<h3>Miniaturas y carátulas</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#clef"/></svg></span><span><a href="#notation">Partitura o tablatura</a><small>Guitar Pro y MusicXML</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#lyrics_outlined"/></svg></span><span><a href="#size">Letra con acordes</a><small>Canción en texto</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#description_outlined"/></svg></span><span><a href="#pdf">PDF</a><small>Mientras carga la primera página</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#album_outlined"/></svg></span><span><a href="#details">Sin carátula</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#image_search"/></svg></span><span><a href="#details">Buscar carátula</a><small>En internet</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#add_photo_alternate_outlined"/></svg></span><span><a href="#details">Elegir imagen</a><small>Desde tu dispositivo</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#hide_image_outlined"/></svg></span><span><a href="#details">Quitar carátula</a></span></li>
+</ul>
+</div>
+<div class="group">
+<h3>Filtro de acordes</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#check"/></svg></span><span><a href="#chords">Lo controlo</a><small>Acorde en verde</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#block"/></svg></span><span><a href="#chords">Lo evito</a><small>Acorde en rojo</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#verified_outlined"/></svg></span><span><a href="#chords">Solo acordes verdes</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#school_outlined"/></svg></span><span><a href="#chords">Con algún verde</a><small>Para aprender</small></span></li>
+</ul>
+</div>
+<div class="group">
+<h3>Todas las canciones</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#metronome"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#metronome-on"/></svg></span><span><a href="#metronome">Metrónomo</a><small>Relleno si está sonando</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#mic_none"/></svg></span><span><a href="#recorder">Grabar</a><small>Abre la grabadora</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#repeat"/></svg></span><span><a href="#loop">Repetir sección</a><small>Practicar un trozo en bucle</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#slideshow"/></svg></span><span><a href="#live">Modo directo</a><small>Pantalla completa para tocar</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#fork"/></svg></span><span><a href="#tuner">Afinador</a><small>En los PDF está en el menú</small></span></li>
+</ul>
+</div>
+<div class="group">
+<h3>Texto y partituras</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#keyboard_double_arrow_down"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#pause_circle_outline"/></svg></span><span><a href="#autoscroll">Autoscroll</a><small>Arrancar y parar</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#pause"/></svg></span><span><a href="#autoscroll">Pausar autoscroll</a><small>Junto a la velocidad</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#accidentals"/></svg></span><span><a href="#key">Tono y capo</a><small>Con fondo si has cambiado algo</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#auto_fix_high"/></svg></span><span><a href="#key">Sugerir capo</a><small>El que deja menos cejillas</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#clef"/></svg></span><span><a href="#notation">Notación</a><small>Tablatura, pentagrama o los dos</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#layers_outlined"/></svg></span><span><a href="#notation">Pista</a><small>Elegir instrumento</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#zoom_out"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#zoom_in"/></svg></span><span><a href="#size">Reducir y ampliar</a><small>Tamaño de la partitura</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#text_decrease"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#text_increase"/></svg></span><span><a href="#size">Tamaño de letra</a><small>En canciones de texto</small></span></li>
+</ul>
+</div>
+<div class="group">
+<h3>PDF</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#chrome_reader_mode_outlined"/></svg></span><span><a href="#pdf">Modo de lectura</a><small>Una página, dos o media</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#crop"/></svg></span><span><a href="#pdf">Recorte automático</a><small>Con fondo si está activo</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#grid_view_outlined"/></svg></span><span><a href="#pdf">Páginas</a><small>Miniaturas para saltar</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#zoom_in"/></svg></span><span><a href="#pdf">Zoom</a><small>En el ordenador</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#fit_screen_outlined"/></svg></span><span><a href="#pdf">Ver la página entera</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit_outlined"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit"/></svg></span><span><a href="#annotate">Anotar</a><small>Relleno mientras anotas</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#highlight"/></svg></span><span><a href="#annotate">Resaltador</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#eraser"/></svg></span><span><a href="#annotate">Borrador</a><small>La goma: borra anotaciones</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#undo"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#redo"/></svg></span><span><a href="#annotate">Deshacer y rehacer</a></span></li>
+</ul>
+</div>
+<div class="group">
+<h3>Repetir y metrónomo</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#play_arrow"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#stop"/></svg></span><span><a href="#metronome">Metrónomo en marcha</a><small>Arrancar y parar</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#play_arrow"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#pause"/></svg></span><span><a href="#loop">Repetición en marcha</a><small>Empezar y pausar</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#touch_app_outlined"/></svg></span><span><a href="#loop">Toca para elegir</a><small>Dónde empieza y acaba la sección</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#edit_outlined"/></svg></span><span><a href="#loop">Cambiar la sección</a></span></li>
+</ul>
+</div>
+<div class="group">
+<h3>Setlists y colecciones</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#play_arrow"/></svg></span><span><a href="#setlists">Tocar</a><small>Empieza la setlist</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#skip_previous"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#skip_next"/></svg></span><span><a href="#setlists">Canción anterior y siguiente</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#drag_indicator"/></svg></span><span><a href="#setlists">Arrastrar</a><small>Cambiar el orden</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#drive_file_rename_outline"/></svg></span><span><a href="#setlists">Renombrar</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#warning_amber"/></svg></span><span><a href="#setlists">Aviso entre canciones</a><small>Cambia la afinación o el capo</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#remove_circle_outline"/></svg></span><span><a href="#collections">Quitar de la colección</a></span></li>
+</ul>
+</div>
+<div class="group">
+<h3>Afinador</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#speed"/></svg></span><span><a href="#tuner">Aguja</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#album_outlined"/></svg></span><span><a href="#tuner">Estroboscópico</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#volume_off_outlined"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#volume_up"/></svg></span><span><a href="#tuner">Tono de referencia</a><small>Apagado y encendido</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#graphic_eq"/></svg></span><span><a href="#tuner">Cuerda detectada</a><small>La que está sonando</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#mic_off_outlined"/></svg></span><span><a href="#help">Sin micrófono</a><small>Falta el permiso o ha fallado</small></span></li>
+</ul>
+</div>
+<div class="group">
+<h3>Grabadora</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#mic"/></svg></span><span><a href="#recorder">Grabar sonido</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#videocam_outlined"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#videocam"/></svg></span><span><a href="#recorder">Grabar con la cámara</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#fiber_manual_record"/></svg></span><span><a href="#recorder">Empezar a grabar</a><small>Con la cámara abierta</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#stop_circle"/></svg></span><span><a href="#recorder">Parar y guardar</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#cameraswitch_outlined"/></svg></span><span><a href="#recorder">Cambiar de cámara</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#video_library_outlined"/></svg></span><span><a href="#recorder">Grabaciones</a><small>Lo que ya has grabado</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#play_arrow"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#stop"/></svg></span><span><a href="#recorder">Escuchar</a><small>Y parar</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#share"/></svg></span><span><a href="#recorder">Compartir vídeo</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#save_alt"/></svg></span><span><a href="#recorder">Guardar vídeo</a></span></li>
+</ul>
+</div>
+<div class="group">
+<h3>Carpeta compartida</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#cloud_sync_outlined"/></svg></span><span><a href="#sync">Carpeta compartida</a><small>Entrada en Ajustes</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#cloud_outlined"/></svg></span><span><a href="#sync">Dropbox</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#folder_open_outlined"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#folder_outlined"/></svg></span><span><a href="#sync">Carpeta del ordenador</a><small>Elegirla y ya elegida</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#sync"/></svg></span><span><a href="#sync">Sincronizar ahora</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#playlist_add_check"/></svg></span><span><a href="#sync">Importar automáticamente lo nuevo</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#cloud_download_outlined"/></svg></span><span><a href="#sync">Partituras nuevas</a><small>Pendientes de importar</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#cloud_off_outlined"/></svg></span><span><a href="#help">Sin acceso</a><small>Hay que volver a conectar</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#login"/></svg></span><span><a href="#sync">Volver a conectar</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#link_off"/></svg></span><span><a href="#sync">Desconectar</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#error_outline"/></svg></span><span><a href="#sync">Archivos con error</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#content_paste"/></svg></span><span><a href="#sync">Pegar el código</a><small>Al conectar Dropbox</small></span></li>
+</ul>
+</div>
+<div class="group">
+<h3>Ajustes</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#invert_colors_outlined"/></svg></span><span><a href="#settings">Oscurecer los PDF</a><small>En modo oscuro</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#auto_stories_outlined"/></svg></span><span><a href="#settings">Avance en dos páginas</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#light_mode_outlined"/></svg></span><span><a href="#settings">Pantalla encendida</a><small>En modo directo</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#volume_up_outlined"/></svg></span><span><a href="#metronome">Sonido del metrónomo</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#keyboard_outlined"/></svg></span><span><a href="#pedal">Pedal y teclado</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#backup_outlined"/></svg></span><span><a href="#backup">Crear copia de seguridad</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#settings_backup_restore"/></svg></span><span><a href="#backup">Restaurar copia de seguridad</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#help_outline"/></svg></span><span><b>Guía de uso</b><small>Esta página</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#favorite_border"/></svg></span><span><b>Apoya el proyecto</b></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#open_in_new"/></svg></span><span><b>Se abre fuera de la app</b></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#info_outline"/></svg></span><span><a href="#help">Acerca de</a><small>La versión que tienes</small></span></li>
+</ul>
+</div>
+<div class="group">
+<h3>Probar el pedal</h3>
+<ul class="legend">
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#sensors"/></svg></span><span><a href="#pedal">Probar</a><small>Abre la prueba</small></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#arrow_downward"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#arrow_upward"/></svg></span><span><a href="#pedal">Pisar y soltar</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#timer_outlined"/></svg></span><span><a href="#pedal">Pulsación larga</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#filter_2"/></svg></span><span><a href="#pedal">Doble pulsación</a></span></li>
+<li><span class="ics"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="img/guide/icons.svg#repeat"/></svg></span><span><a href="#pedal">Tecla mantenida</a><small>El pedal repite la señal</small></span></li>
+</ul>
+</div>
+</section>
+<footer><a href="#top">Volver arriba</a> <a href="privacidad.html?lang=es">Privacidad</a> <span>© 2026 Eklectikapp</span></footer>
+</main>
+</div>
+<script src="guide.js"></script>
+</body>
+</html>
